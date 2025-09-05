@@ -1,0 +1,12 @@
+# FastAPI and Server
+fastapi
+uvicorn[standard]
+
+# Structured Logging
+structlog
+
+# Configuration Management
+pydantic-settings
+pydantic
+# JWT Authentication
+PyJWT[crypto]

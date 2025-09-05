@@ -1,0 +1,13 @@
+# Environment variables
+# 绝对不要把包含密钥的 .env 文件上传到 GitHub！
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE configuration files
+.idea/
+.vscode/
